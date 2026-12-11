@@ -1,4 +1,4 @@
-# 🏦 CyberBank
+# 🏦 SYPER-BANK
 ### Intelligent Digital Banking Platform | Behavioral Security & Threat Monitoring
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## 🚀 Overview
 
-**CyberBank** is a digital banking application built with a strong focus on cybersecurity and user behavior monitoring.
+**SYPER-BANK** is a digital banking application built with a strong focus on cybersecurity and user behavior monitoring.
 
 Beyond traditional banking functionality, the project explores how behavioral signals and activity patterns can help identify suspicious interactions and potentially unauthorized access.
 
@@ -24,7 +24,7 @@ The platform aims to combine banking operations with security-oriented monitorin
 
 ## 🛡️ Security & Behavioral Intelligence
 
-CyberBank focuses on multiple security concepts:
+SYPER-BANK focuses on multiple security concepts:
 
 - **Behavioral Monitoring:** Observing user interaction patterns to identify unusual activity.
 - **Keystroke Dynamics:** Analyzing typing rhythm and timing characteristics as potential behavioral signals.
@@ -58,7 +58,7 @@ CyberBank focuses on multiple security concepts:
 
 ## 🏗️ Project Architecture
 
-CyberBank is organized around two complementary areas:
+SYPER-BANK is organized around two complementary areas:
 
 **1. Banking Application**
 - User-facing banking functionality.
@@ -84,8 +84,8 @@ CyberBank is organized around two complementary areas:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/osaad8256-sketch/cyberbank.git
-cd cyberbank
+git clone https://github.com/osaad8256-sketch/SYPER-BANK.git
+cd SYPER-BANK
 ```
 
 ### 2. Install Dependencies
@@ -135,7 +135,7 @@ http://127.0.0.1:8000
 
 ## 🔒 Security & Privacy
 
-Security is a central concept in CyberBank.
+Security is a central concept in SYPER-BANK.
 
 - Never commit `.env` files or credentials.
 - Never publish database passwords, API keys, or secret tokens.
@@ -146,7 +146,7 @@ Security is a central concept in CyberBank.
 
 ## 🎯 Project Objectives
 
-CyberBank demonstrates the intersection of:
+SYPER-BANK demonstrates the intersection of:
 
 - Digital Banking Systems
 - Cybersecurity Engineering
@@ -166,7 +166,7 @@ GitHub: [@osaad8256-sketch](https://github.com/osaad8256-sketch)
 ---
 
 <p align="center">
-  <strong>CYBERBANK — Security Beyond Authentication.</strong>
+  <strong>SYPER-BANK — Security Beyond Authentication.</strong>
   <br />
   <sub>Exploring smarter and more secure digital banking experiences.</sub>
 </p>
